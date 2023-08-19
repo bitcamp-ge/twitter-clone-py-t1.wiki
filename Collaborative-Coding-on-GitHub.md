@@ -64,6 +64,10 @@ git commit README.md -m "#1 Add README.md"
 
 Now you're code is ready to be pushed!
 
+
+> #### Note
+> **ALWAYS WRITE EXPLICIT AND CLEAR COMMIT MESSAGES.**
+
 # Pushing changes
 
 Now that you have made changes on your local machine. Its time to [push](https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository) this changes to the repository too for everyone else to see.
