@@ -1,3 +1,5 @@
+**[English][en]** - [ქართული][ge]
+
 This page explains how to create your own branch of a GitHub project, commit changes, push changes, opening pull request and more.
 
 # Getting started
@@ -100,3 +102,6 @@ After review is over and your teammates approve your code you can merge your bra
 - docs.github.com - [GitHub basics](https://docs.github.com/en/get-started/quickstart/hello-world)
 - git-scm.com - [Git tutorial](https://git-scm.com/docs/gittutorial)
 - vickysteeves.gitlab.io - [Collaborating with Git](https://vickysteeves.gitlab.io/collaborating-with-git/collaborating-with-git.html)
+
+[en]: https://github.com/bitcamp-ge/twitter-clone-py-t1/wiki/Collaborative-Coding-on-GitHub
+[ge]: https://github.com/bitcamp-ge/twitter-clone-py-t1/wiki/%E1%83%97%E1%83%90%E1%83%9C%E1%83%90%E1%83%9B%E1%83%A8%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%9A%E1%83%9D%E1%83%91%E1%83%90-GitHub%E2%80%90%E1%83%96%E1%83%94
